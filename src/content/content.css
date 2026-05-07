@@ -1,0 +1,103 @@
+@config "../../tailwind.content.config.js";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(24px) scale(0.98);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+}
+
+#one-click-bug-reporter-root,
+#one-click-bug-reporter-root * {
+  box-sizing: border-box;
+}
+
+#one-click-bug-reporter-root [data-br-theme="dark"] {
+  color: #e2e8f0;
+}
+
+#one-click-bug-reporter-root [data-br-theme="dark"] .br-bg-white,
+#one-click-bug-reporter-root [data-br-theme="dark"] .br-bg-slate-50,
+#one-click-bug-reporter-root [data-br-theme="dark"] .br-bg-slate-100 {
+  background-color: #0f172a !important;
+}
+
+#one-click-bug-reporter-root [data-br-theme="dark"] .br-bg-white\/82,
+#one-click-bug-reporter-root [data-br-theme="dark"] .br-bg-white\/92,
+#one-click-bug-reporter-root [data-br-theme="dark"] .br-bg-white\/86 {
+  background-color: rgba(15, 23, 42, 0.92) !important;
+}
+
+#one-click-bug-reporter-root [data-br-theme="dark"] .br-bg-slate-900,
+#one-click-bug-reporter-root [data-br-theme="dark"] .br-bg-slate-800 {
+  background-color: #e2e8f0 !important;
+  color: #020617 !important;
+}
+
+#one-click-bug-reporter-root [data-br-theme="dark"] .br-bg-slate-950\/60 {
+  background-color: rgba(2, 6, 23, 0.78) !important;
+}
+
+#one-click-bug-reporter-root [data-br-theme="dark"] .br-border-slate-100,
+#one-click-bug-reporter-root [data-br-theme="dark"] .br-border-slate-200,
+#one-click-bug-reporter-root [data-br-theme="dark"] .br-border-slate-300,
+#one-click-bug-reporter-root [data-br-theme="dark"] .br-border-white\/80 {
+  border-color: #334155 !important;
+}
+
+#one-click-bug-reporter-root [data-br-theme="dark"] .br-text-slate-950,
+#one-click-bug-reporter-root [data-br-theme="dark"] .br-text-slate-900,
+#one-click-bug-reporter-root [data-br-theme="dark"] .br-text-slate-800,
+#one-click-bug-reporter-root [data-br-theme="dark"] .br-text-slate-700 {
+  color: #e2e8f0 !important;
+}
+
+#one-click-bug-reporter-root [data-br-theme="dark"] .br-text-slate-600,
+#one-click-bug-reporter-root [data-br-theme="dark"] .br-text-slate-500,
+#one-click-bug-reporter-root [data-br-theme="dark"] .br-text-slate-400 {
+  color: #94a3b8 !important;
+}
+
+#one-click-bug-reporter-root [data-br-theme="dark"] input,
+#one-click-bug-reporter-root [data-br-theme="dark"] textarea,
+#one-click-bug-reporter-root [data-br-theme="dark"] select {
+  background-color: #020617 !important;
+  border-color: #334155 !important;
+  color: #e2e8f0 !important;
+}
+
+#one-click-bug-reporter-root [data-br-theme="dark"] option {
+  background-color: #020617;
+  color: #e2e8f0;
+}
+
+#one-click-bug-reporter-root [data-br-theme="dark"] .br-bg-emerald-50 {
+  background-color: rgba(6, 78, 59, 0.35) !important;
+}
+
+#one-click-bug-reporter-root [data-br-theme="dark"] .br-bg-rose-50 {
+  background-color: rgba(127, 29, 29, 0.35) !important;
+}
+
+#one-click-bug-reporter-root [data-br-theme="dark"] .br-shadow-sm,
+#one-click-bug-reporter-root [data-br-theme="dark"] .br-shadow-md,
+#one-click-bug-reporter-root [data-br-theme="dark"] .br-shadow-2xl {
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.38) !important;
+}
+
+#one-click-bug-reporter-root [data-br-theme="dark"] .hover\:br-bg-white:hover,
+#one-click-bug-reporter-root [data-br-theme="dark"] .hover\:br-bg-slate-50:hover,
+#one-click-bug-reporter-root [data-br-theme="dark"] .hover\:br-bg-slate-800:hover,
+#one-click-bug-reporter-root [data-br-theme="dark"] .hover\:br-bg-slate-900:hover {
+  background-color: #1e293b !important;
+  color: #f8fafc !important;
+}
