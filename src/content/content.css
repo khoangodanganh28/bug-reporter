@@ -1,6 +1,11 @@
 @config "../../tailwind.content.config.js";
 
-@tailwind base;
+/*
+ * Do not include `@tailwind base` in the content script.
+ * Tailwind Preflight is global CSS and gets injected into every host page as soon
+ * as the extension loads, which can change website typography, borders, form
+ * controls, and layout even before the reporter is opened.
+ */
 @tailwind components;
 @tailwind utilities;
 
